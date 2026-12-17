@@ -93,10 +93,11 @@ function About() {
         <div>
           <h2>Who Am I?</h2>
 
-          <p>
-            My name is Khaled Al Akili. I am a student of Centennial College studying Software Engineering Technology. I am interested in
-            I'm interested in technology, programming, and web development.
-          </p>
+<p>
+  My name is Khaled Al Akili. I am a student at Centennial College
+  studying Software Engineering Technology. I am interested in
+  technology, programming, and web development.
+</p>
 
           <p>
             I enjoy learning new skills, solving problems, and developing
@@ -109,7 +110,12 @@ function About() {
             My goal is to improve my programming skills and build professional
             websites and applications.
           </p>
-
+<p>
+  I am continuously improving my skills by developing full-stack
+  applications using MongoDB, Express.js, React, and Node.js.
+  I also enjoy learning about cloud deployment and modern software
+  development practices.
+</p>
           <a
             href="/resume.pdf"
             target="_blank"
