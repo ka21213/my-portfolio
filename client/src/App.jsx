@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import SignIn from "./SignIn";
 import SignUp from "./SignUp";
+
 import {
   BrowserRouter,
   Routes,
@@ -10,6 +11,7 @@ import {
   Navigate,
 } from "react-router-dom";
 import "./App.css";
+import API_BASE_URL from "./api";
 import AdminDashboard from "./AdminDashboard";
 import ManageProjects from "./ManageProjects";
 import ManageEducation from "./ManageEducation";
@@ -131,7 +133,7 @@ function Projects() {
   useEffect(() => {
     async function fetchProjects() {
       try {
-        const response = await fetch("http://localhost:5000/api/projects");
+        const response = await fetch(`${API_BASE_URL}/api/projects`);
 
         if (!response.ok) {
           throw new Error("Could not retrieve projects.");
@@ -197,7 +199,7 @@ function Education() {
     async function fetchQualifications() {
       try {
         const response = await fetch(
-          "http://localhost:5000/api/qualifications"
+          	`${API_BASE_URL}/api/qualifications`
         );
 
         if (!response.ok) {
@@ -338,7 +340,7 @@ function Contact() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/contacts",
+        `${API_BASE_URL}/api/contacts`,
         {
           method: "POST",
           headers: {
@@ -478,7 +480,7 @@ function App() {
 
       try {
         const response = await fetch(
-          "http://localhost:5000/api/auth/me",
+          `${API_BASE_URL}/api/auth/me`,
           {
             headers: {
               Authorization: `Bearer ${token}`,

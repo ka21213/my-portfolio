@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
+import API_BASE_URL from "./api";
 
 function ManageUsers() {
-  const API_URL = "http://localhost:5000/api/users";
+ const API_URL = `${API_BASE_URL}/api/users`;
 
   const [users, setUsers] = useState([]);
   const [editingId, setEditingId] = useState(null);

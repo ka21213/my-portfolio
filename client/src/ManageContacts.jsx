@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
+import API_BASE_URL from "./api";
 
 function ManageContacts() {
-  const API_URL = "http://localhost:5000/api/contacts";
+  const API_URL = `${API_BASE_URL}/api/contacts`;
 
   const [contacts, setContacts] = useState([]);
   const [editingId, setEditingId] = useState(null);

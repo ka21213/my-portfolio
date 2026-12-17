@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import API_BASE_URL from "./api";
 
 function ManageProjects() {
   const [projects, setProjects] = useState([]);
@@ -9,7 +10,7 @@ function ManageProjects() {
   const [error, setError] = useState("");
   const [message, setMessage] = useState("");
 
-  const API_URL = "http://localhost:5000/api/projects";
+ const API_URL = `${API_BASE_URL}/api/projects`;
 
   const token = localStorage.getItem("token");
 

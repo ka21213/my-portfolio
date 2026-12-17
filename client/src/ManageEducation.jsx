@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
-
+import API_BASE_URL from "./api";
 function ManageEducation() {
-  const API_URL = "http://localhost:5000/api/qualifications";
+  const API_URL = `${API_BASE_URL}/api/qualifications`;
 
   const [qualifications, setQualifications] = useState([]);
   const [formData, setFormData] = useState({

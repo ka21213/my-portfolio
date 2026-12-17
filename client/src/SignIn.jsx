@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
+import API_BASE_URL from "./api"; 
 
 function SignIn({ onLogin }) {
   const [email, setEmail] = useState("");
@@ -16,7 +17,7 @@ function SignIn({ onLogin }) {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/auth/signin",
+        `${API_BASE_URL}/api/auth/signin`,
         {
           method: "POST",
           headers: {
